@@ -12,27 +12,14 @@ import {
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 
 // Firebase Console の「プロジェクトの設定 > マイアプリ > SDK の設定と構成」から貼り付け
-// Import the functions you need from the SDKs you need
-import { initializeApp } from "firebase/app";
-import { getAnalytics } from "firebase/analytics";
-// TODO: Add SDKs for Firebase products that you want to use
-// https://firebase.google.com/docs/web/setup#available-libraries
-
-// Your web app's Firebase configuration
-// For Firebase JS SDK v7.20.0 and later, measurementId is optional
-const firebaseConfig = {
+const FIREBASE_CONFIG = {
   apiKey: "AIzaSyAfz-gZyJPup0Zf3kBnK5VFp-KCPb33At4",
   authDomain: "sepaktakraw-circle-94ddc.firebaseapp.com",
   projectId: "sepaktakraw-circle-94ddc",
   storageBucket: "sepaktakraw-circle-94ddc.firebasestorage.app",
   messagingSenderId: "146647634959",
-  appId: "1:146647634959:web:d0aa3bccd195241a20ff7a",
-  measurementId: "G-VDJ31YCMSZ"
+  appId: "1:146647634959:web:d0aa3bccd195241a20ff7a"
 };
-
-// Initialize Firebase
-const app = initializeApp(firebaseConfig);
-const analytics = getAnalytics(app);
 
 const STORAGE_KEY = "sepaktakraw_circle_app_v1";
 const PRESETS_KEY = "sepaktakraw_presets_v1";
