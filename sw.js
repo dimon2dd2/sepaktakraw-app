@@ -1,4 +1,4 @@
-const CACHE_NAME = "sepaktakraw-v1";
+const CACHE_NAME = "sepaktakraw-v2";
 const ASSETS = ["./", "./index.html", "./style.css", "./script.js", "./manifest.json"];
 
 self.addEventListener("install", (e) => {
